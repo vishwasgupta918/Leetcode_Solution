@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Array
 |  |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0875-koko-eating-bananas) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1357-apply-discount-every-n-orders) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2301-match-substring-after-replacement) |
@@ -194,4 +196,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2301-match-substring-after-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
