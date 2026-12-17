@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0207-course-schedule) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2097-valid-arrangement-of-pairs) |
@@ -13,12 +14,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0207-course-schedule) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1992-find-all-groups-of-farmland) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0207-course-schedule) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
@@ -50,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -155,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Combinatorics
 |  |
@@ -206,4 +211,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
