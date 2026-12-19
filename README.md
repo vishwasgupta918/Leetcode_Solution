@@ -37,12 +37,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0875-koko-eating-bananas) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1357-apply-discount-every-n-orders) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/2097-valid-arrangement-of-pairs) |
