@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0207-course-schedule) |
+| [0672-bulb-switcher-ii](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0672-bulb-switcher-ii) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1992-find-all-groups-of-farmland) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0207-course-schedule) |
+| [0672-bulb-switcher-ii](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0672-bulb-switcher-ii) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1992-find-all-groups-of-farmland) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -243,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/vishwasgupta918/Leetcode_Solution/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
